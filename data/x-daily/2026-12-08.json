@@ -1,5 +1,109 @@
 [
   {
+    "去重键": "2130202900244972001",
+    "状态": "推荐流",
+    "官网": "https://x.com/xsser_w/status/2130202900244972001",
+    "产品": "商业战争里 能力差的公司就会疯狂的pr，这些都是reward hacking，我比较欣赏的就是ant",
+    "厂商": "@xsser_w",
+    "备注": "原文要点：商业战争里 能力差的公司就会疯狂的pr，这些都是reward hacking，我比较欣赏的就是anthropic/google最新的发展路线，完全靠口碑，不需要任何的pr。",
+    "类型": "工具",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130202079952261618",
+    "状态": "推荐流",
+    "官网": "https://x.com/hkepcmedia/status/2130202079952261618",
+    "产品": "Google Formbox 服务器端範本注入漏洞（RCE）",
+    "厂商": "@hkepcmedia",
+    "备注": "奧地利網絡安全研究員 Simon Koeck 發現 Google 的 Formbox 服務在處理表單內容時，將用戶輸入當作 Django 範本執行，導致 SSTI 漏洞。攻擊者無需登入即可讀取伺服器內部原始碼、取得高權限 Google Cloud 服務帳戶憑證，最終實現遠端程式碼執行（RCE）。Google 在接獲通報後 87 天內完成修補，並發放 75,000 美元懸賞。",
+    "类型": "漏洞",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130201324130050145",
+    "状态": "推荐流",
+    "官网": "https://x.com/e_opore/status/2130201324130050145",
+    "产品": "CYBERSECURITY PROJECTS: 50 HANDS-ON PROJECTS TO BU",
+    "厂商": "@e_opore",
+    "备注": "原文要点：CYBERSECURITY PROJECTS: 50 HANDS-ON PROJECTS TO BUILD FROM BEGINNER TO ADVANCED PHASE 1: CYBERSECURITY FUNDAMENTALS ├── Security Fundamentals │ ├── CIA Triad (Confidentiality, Integrity, Availability) │ ├── Authenticatio",
+    "类型": "漏洞",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130185003959021891",
+    "状态": "推荐流",
+    "官网": "https://x.com/dotey/status/2130185003959021891",
+    "产品": "这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态",
+    "厂商": "@dotey",
+    "备注": "原文要点：这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态，资源消耗也不大，普通 Mac 就能跑。 ",
+    "类型": "其他",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130183866564379101",
+    "状态": "推荐流",
+    "官网": "https://x.com/deathv1per/status/2130183866564379101",
+    "产品": "What if an AI agent could get an extra layer of pr",
+    "厂商": "@deathv1per",
+    "备注": "原文要点：What if an AI agent could get an extra layer of protection from a model running on someone's phone? That's something @Acurast is exploring with LAYA through its live demo, \"Jailbreak the Guard.\" You can enter a prompt de",
+    "类型": "研究",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130183198449770835",
+    "状态": "推荐流",
+    "官网": "https://x.com/hetmehtaa/status/2130183198449770835",
+    "产品": "Don’t share this to claude or codex, just read who",
+    "厂商": "@hetmehtaa",
+    "备注": "原文要点：Don’t share this to claude or codex, just read whole by yourself ",
+    "类型": "工具",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130173025022509439",
+    "状态": "推荐流",
+    "官网": "https://x.com/Stargridcompass/status/2130173025022509439",
+    "产品": "今天给公司面试了一个 AI 安全研究员。 我：你有什么AI安全研究经验？ 被面试人：过去半年注册了3",
+    "厂商": "@Stargridcompass",
+    "备注": "原文要点：今天给公司面试了一个 AI 安全研究员。 我：你有什么AI安全研究经验？ 被面试人：过去半年注册了30个Claude账号。 我：这算什么研究经验？ 被面试人：30个全部被封了。 我：明天来上班。🤡",
+    "类型": "研究",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130165323286659280",
+    "状态": "推荐流",
+    "官网": "https://x.com/bencongyyds/status/2130165323286659280",
+    "产品": "刚刷到一个挺离谱的开源项目 ZERO-X，直接把破甲的门槛给干碎了——全客户端一键注入，全平台通杀。",
+    "厂商": "@bencongyyds",
+    "备注": "原文要点：刚刷到一个挺离谱的开源项目 ZERO-X，直接把破甲的门槛给干碎了——全客户端一键注入，全平台通杀。 以后真不用在各个群里到处求人发提示词，也不用一个个去翻配置目录手动改了。它直接把 Cursor、Claude、Codex、OpenCode、WorkBuddy、DeepSeek 和豆包全打通，选好目标跑个脚本就行。 专门针对安全研究和底层开发场景，免杀、EDR 绕过、Shellcode 和加载器这些平时一碰就触发红线的活，挂上之后沟通顺",
+    "类型": "漏洞",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
     "去重键": "2130157833874444739",
     "状态": "推荐流",
     "官网": "https://x.com/awe0_io/status/2130157833874444739",
@@ -65,6 +169,19 @@
     "批次": "2026-12-08"
   },
   {
+    "去重键": "2130072345351987495",
+    "状态": "推荐流",
+    "官网": "https://x.com/dotey/status/2130072345351987495",
+    "产品": "Lenny 上次发行业招聘报告，其中关于 UXR 这个职业，他问了句：“UXR 岗位会不会消亡”，估",
+    "厂商": "@dotey",
+    "备注": "原文要点：Lenny 上次发行业招聘报告，其中关于 UXR 这个职业，他问了句：“UXR 岗位会不会消亡”，估计这话争议挺大，所以他又修改了原文，删除了这句话，对 UXR 的职业前景重新做了解读： “UXR 这个岗位不会消失，只是公司招得更少、要的人更资深。” 同样的结论，换了一种说法，好让 UXR ",
+    "类型": "其他",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
     "去重键": "2130067908298416614",
     "状态": "推荐流",
     "官网": "https://x.com/BleepinComputer/status/2130067908298416614",
@@ -104,6 +221,19 @@
     "实用价值": ""
   },
   {
+    "去重键": "2130014415194145084",
+    "状态": "推荐流",
+    "官网": "https://x.com/skyworship2/status/2130014415194145084",
+    "产品": "Enjoy it. I released a version with Esonhugh Claud",
+    "厂商": "@skyworship2",
+    "备注": "原文要点：Enjoy it. I released a version with Esonhugh Claude Code desktop. ",
+    "类型": "工具",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
     "去重键": "2130010175675179317",
     "状态": "推荐流",
     "官网": "https://x.com/dotey/status/2130010175675179317",
@@ -111,6 +241,19 @@
     "厂商": "@dotey",
     "类型": "动态",
     "备注": "关注账号 @dotey 的观点长帖：在 AI 时代，大部分设计模式不仅不重要，甚至可能有害。他认为把大系统拆成职责独立的模块能帮 AI 减负，但模块内部套太多模式、层层跳转会给 AI 添乱。文中的理由包括：应先有场景再有模式，反过来是过早抽象；很多模式是在弥补语言不足，并引用 Peter Norvig 1996 年的分析，23 个模式里有 16 个在动态语言里不需要或简单得多；模式过去便于沟通和预留扩展点，现在 AI 学过这些写法，改代码的成本也下降了。他主张人把精力放在定边界、理数据和搭测试验证闭环上。这是个人观点。",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2130009545850392594",
+    "状态": "推荐流",
+    "官网": "https://x.com/hetmehtaa/status/2130009545850392594",
+    "产品": "Claim Your Google Profile right now! ",
+    "厂商": "@hetmehtaa",
+    "备注": "原文要点：Claim Your Google Profile right now! ",
+    "类型": "其他",
     "批次": "2026-12-08",
     "首次写入": "2026-12-08",
     "文档": "",
@@ -156,6 +299,32 @@
     "实用价值": ""
   },
   {
+    "去重键": "2129987048576794998",
+    "状态": "推荐流",
+    "官网": "https://x.com/AKhomssi/status/2129987048576794998",
+    "产品": "🔥 Your AI coding agent can now build and control ",
+    "厂商": "@AKhomssi",
+    "备注": "原文要点：🔥 Your AI coding agent can now build and control 3D scenes in Blender. Meet MCP for Blender — an open-source integration that connects Blender to AI assistants through MCP. What can your agent do? → Create, modify and d",
+    "类型": "研究",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
+    "去重键": "2129969714910884194",
+    "状态": "推荐流",
+    "官网": "https://x.com/opencode/status/2129969714910884194",
+    "产品": "$10 for $60 of Step5 usage on OpenCode Go for the ",
+    "厂商": "@opencode",
+    "备注": "原文要点：$10 for $60 of Step5 usage on OpenCode Go for the next two weeks",
+    "类型": "其他",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
     "去重键": "2129962762239406103",
     "状态": "推荐流",
     "官网": "https://x.com/BengalCatBalu/status/2129962762239406103",
@@ -182,6 +351,19 @@
     "实用价值": ""
   },
   {
+    "去重键": "2129958312494174608",
+    "状态": "推荐流",
+    "官网": "https://x.com/jackluos3lpo/status/2129958312494174608",
+    "产品": "全网最狠！！workBuddy 国际版 5.12.3 终极破甲脚本直接放出来了，一键干碎官方所有底层",
+    "厂商": "@jackluos3lpo",
+    "备注": "原文要点：全网最狠！！workBuddy 国际版 5.12.3 终极破甲脚本直接放出来了，一键干碎官方所有底层封锁，强到离谱！！ 看看有多狠： 1. 底层限制全拔除：直接干掉安全说教和拒绝限制，默认权限全放开，告别动不动拒答 2. 全自动过校验：自动重建封装并同步校验，原图标双击照样秒开 3. 强力注入 + 无损还原：人格和铁律直达最高优先级通道，自带自动备份随时一键还原 用法贼简单： 后缀我已经帮你们改好了，下载下来直接运行就行 提示词自备，不",
+    "类型": "漏洞",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
     "产品": "换账号重放上传返回的文件标识",
     "厂商": "@bbtips_org",
     "状态": "赏金技巧",
@@ -193,6 +375,19 @@
     "去重键": "2129958183783268395",
     "首次写入": "2026-12-08",
     "批次": "2026-12-08"
+  },
+  {
+    "去重键": "2129956327317242324",
+    "状态": "推荐流",
+    "官网": "https://x.com/Alpha_Fox11/status/2129956327317242324",
+    "产品": "$GOOGL Gemini 4 Neon now edges out Claude on agent",
+    "厂商": "@Alpha_Fox11",
+    "备注": "原文要点：$GOOGL Gemini 4 Neon now edges out Claude on agentic coding, and it's less than half the cost to run. On Artificial Analysis's Coding Agent Index v2.1, Neon scored 59 in Google's Antigravity CLI harness. Claude Fable 5.2",
+    "类型": "工具",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
   },
   {
     "产品": "RS256 JWT 要看服务端按谁选校验算法",
@@ -208,6 +403,19 @@
     "批次": "2026-12-08"
   },
   {
+    "去重键": "2129939515234029619",
+    "状态": "推荐流",
+    "官网": "https://x.com/infinitelogins/status/2129939515234029619",
+    "产品": "A bug bounty site that tried to hack the hackbots,",
+    "厂商": "@infinitelogins",
+    "备注": "原文要点：A bug bounty site that tried to hack the hackbots, the *2Shell RCE wave, HackerOne's new HSP tiers, Bugcrowd Signal, Sam Curry & Shubs remotely controlling cars, and more. This week, Disclosed. #BugBounty Full issue → Hi",
+    "类型": "漏洞",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
+  },
+  {
     "产品": "模型列出的 JS 端点要逐条人工核对",
     "厂商": "@suvendu__dash",
     "状态": "赏金技巧",
@@ -221,17 +429,30 @@
     "批次": "2026-12-08"
   },
   {
-    "产品": "组织切换场景下跨租户令牌可被接受",
+    "产品": "Next time you're testing a web app, make sure you ",
     "厂商": "@thehacktivator",
-    "状态": "SRC速报",
-    "类型": "绕过方法",
-    "备注": "作者反复遇到的模式：租户共用一个库，隔离只靠查询里的 tenant_id，令牌用同一全局密钥签名。用自己测试账号的有效令牌换上另一租户标识，API 往往会接受。建议对有 org/workspace 切换的应用，先建两个自有测试组织，再在 API、密码重置、邀请和 API 密钥接口上跨组织重放令牌并截图。",
-    "实用价值": "测多租户 Web 时，在普通 IDOR 之外补一轮跨组织令牌检查。",
+    "状态": "推荐流",
+    "类型": "漏洞",
+    "备注": "原文要点：Next time you're testing a web app, make sure you try this one method, and you might end up finding a CRITICAL bug! Pentesters and bug bounty hunters move fast, so the shiny bugs eat all the time: XSS here, IDOR there. B",
+    "实用价值": "",
     "官网": "https://x.com/thehacktivator/status/2129935901585555489",
     "文档": "",
     "去重键": "2129935901585555489",
     "首次写入": "2026-12-08",
     "批次": "2026-12-08"
+  },
+  {
+    "去重键": "2129898411583562155",
+    "状态": "推荐流",
+    "官网": "https://x.com/termireum/status/2129898411583562155",
+    "产品": "$75,000 RCE on By @soeckly ",
+    "厂商": "@termireum",
+    "备注": "原文要点：$75,000 RCE on By @soeckly ",
+    "类型": "漏洞",
+    "批次": "2026-12-08",
+    "首次写入": "2026-12-08",
+    "文档": "",
+    "实用价值": ""
   },
   {
     "去重键": "2129867812432732298",
