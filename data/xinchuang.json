@@ -5353,5 +5353,116 @@
       "https://github.com/YunaiV/ruoyi-vue-pro/archive/refs/heads/master.zip"
     ],
     "直连核验时间": "2026-12-08T11:40:00+08:00"
+  },
+  {
+    "产品": "派胜 ExpressOA C2 企业信创版",
+    "厂商": "长春派胜科技有限公司",
+    "状态": "可下",
+    "层": "OA/门户",
+    "内核系": "自研",
+    "官网": "https://www.paioffice.com/expressoa",
+    "下载页": "https://www.paioffice.com/downloads/c2",
+    "文档": "https://www.paioffice.com/expressoa/docs",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网下载中心「ExpressOA C2 9.0 企业信创版」写明「全面支持国产化：海光 C86/X64 服务器、国产服务器操作系统 银河麒麟、统信、openEuler、国产数据库 KingbaseES」；产品页列 C2 适用操作系统为银河麒麟 V11/V10、统信 V20、openEuler。本轮飞腾认证清单 newest desc 第 1、14–18 页抽样未见派胜条目。统信清单未勾选核验。",
+    "下载条件": "下载中心直接列出 9.0.10（2026/12/1 发布，评估试用 100 用户数，试用截至 2027/6/1）下载地址 https://releases.paioffice.net/expressoa/v9.0/ExpressOA-C2-9.0.10.zip。本轮 HEAD 返回 200，Content-Type application/zip，471922910 字节，无需登录或联系销售。",
+    "去重键": "expressoa-c2",
+    "备注": "2026-12-09 核实官网 C2 企业信创版试用包直链可取。OA 工作流/流版签平台，浏览器访问的 Web 服务；页面标注为 .NET 产品。同厂派胜 PaiOA 政企信创有独立下载通道，另分行记录。",
+    "资产号": 284,
+    "首次写入": "2026-12-09",
+    "直连下载": [
+      "https://releases.paioffice.net/expressoa/v9.0/ExpressOA-C2-9.0.10.zip"
+    ],
+    "直连核验时间": "2026-12-09T12:35:00+09:00"
+  },
+  {
+    "产品": "派胜 PaiOA 协同办公平台（政企信创）",
+    "厂商": "长春派胜科技有限公司",
+    "状态": "可下",
+    "层": "OA/门户",
+    "内核系": "自研",
+    "官网": "https://www.paioffice.com/paioa",
+    "下载页": "https://www.paioffice.com/downloads/paioa",
+    "文档": "https://www.paioffice.com/paioa/docs",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网产品页「派胜 PaiOA 政企信创」写明「自主可控、优先支持国产服务器硬件、国产化操作系统、国产化数据库、OFD 版式文档国家标准」，适用操作系统列银河麒麟 V11/V10、统信 V20、openEuler，并写支持海光 C86/X64 与国密 SM3。本轮飞腾抽样未见派胜条目。统信清单未勾选核验。",
+    "下载条件": "下载中心「派胜 PaiOA 协同办公平台 2026（政企信创）」列出 2026.100.0（2026/12/1 发布，评估试用 100 用户数，试用截至 2027/6/1）下载地址 https://releases.paioffice.net/paioa/v2026/PaiOA-2026.100.0.zip。本轮 HEAD 返回 200，Content-Type application/zip，186412874 字节，无需登录或联系销售。",
+    "去重键": "paioa-xc",
+    "备注": "2026-12-09 核实官网政企信创版试用包直链可取。协同办公/公文工作流平台，Web 访问。与同厂 ExpressOA C2 为不同产品线、独立下载通道，分行记录。",
+    "资产号": 285,
+    "首次写入": "2026-12-09",
+    "直连下载": [
+      "https://releases.paioffice.net/paioa/v2026/PaiOA-2026.100.0.zip"
+    ],
+    "直连核验时间": "2026-12-09T12:35:00+09:00"
+  },
+  {
+    "产品": "OpsAny 数字化运维平台（社区版）",
+    "厂商": "河南我买云信息技术有限公司",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://www.opsany.com/",
+    "下载页": "https://github.com/unixhot/opsany-paas",
+    "文档": "https://docs.opsany.com/deploy/base-install/",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "OpsAny 官方文档「运维平台部署 - 社区版部署」支持列表「测试通过系统」列出 UOS v20/v21/v22、麒麟 v10/v20/v30、OpenEuler 20.03/22.03/23.03；Agent/SSH 支持列表列 UOS v20、中标麒麟、银河麒麟。文档导航另有「信创一体机」商业方案。本轮飞腾抽样未见 OpsAny。统信清单未勾选核验。",
+    "下载条件": "官方文档给出克隆地址 https://github.com/unixhot/opsany-paas（PaaS 完全开源）与 Gitee 镜像，再用安装脚本部署社区版 SaaS。GitHub 源码包 https://github.com/unixhot/opsany-paas/archive/refs/heads/main.zip 本轮 HEAD 200、application/zip；最新标签 v2.3.4（2026-08-02）。SaaS 应用以 Docker 镜像拉取，本轮未逐个核镜像。",
+    "去重键": "opsany-ce",
+    "备注": "2026-12-09 按官方文档支持列表与 GitHub 公开源码入库。运维管理平台，安装后通过 https 域名访问 Web 控制台（统一权限、工作台、资源平台、作业平台、堡垒机等）。厂商据官网备案主体记为河南我买云信息技术有限公司。仓库许可证为 Other。",
+    "资产号": 286,
+    "首次写入": "2026-12-09",
+    "直连下载": [
+      "https://github.com/unixhot/opsany-paas/archive/refs/heads/main.zip"
+    ],
+    "直连核验时间": "2026-12-09T12:35:00+09:00"
+  },
+  {
+    "产品": "联通元景万悟智能体平台（开源版）",
+    "厂商": "中国联通",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/UnicomAI/wanwu",
+    "下载页": "https://github.com/UnicomAI/wanwu",
+    "文档": "https://github.com/UnicomAI/wanwu/blob/main/README_CN.md",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官方 GitHub README_CN「信创适配」写明「已获得《信创人工智能软硬件系统检验证书》，硬件层面支持华为鲲鹏 CPU，软件层面兼容欧拉、CULinux、麒麟等国产操作系统，以及 TiDB 平凯数据库、OceanBase 等国产数据库」，并提供 arm64 的 .env.image.arm64 部署文件。本轮飞腾抽样未见万悟。统信清单未勾选核验。",
+    "下载条件": "GitHub 官方仓库 UnicomAI/wanwu（Apache-2.0）公开源码，源码包 https://github.com/UnicomAI/wanwu/archive/refs/heads/main.zip 本轮 HEAD 200、application/zip；最新 release 标签 v0.6.5（2026-09-18），无附件。Docker Compose 部署，首次启动自动拉取镜像。",
+    "去重键": "unicom-wanwu",
+    "备注": "2026-12-09 按官方 README 信创检验证书表述与 GitHub 公开源码入库。企业级智能体/AI 应用开发平台，部署后通过 http://IP:8081 访问 Web 界面。",
+    "资产号": 287,
+    "首次写入": "2026-12-09",
+    "直连下载": [
+      "https://github.com/UnicomAI/wanwu/archive/refs/heads/main.zip"
+    ],
+    "直连核验时间": "2026-12-09T12:35:00+09:00"
+  },
+  {
+    "产品": "MxsDoc（DocSys）文档管理系统",
+    "厂商": "MxsDoc（GitHub RainyGao-GitHub）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "JavaEE",
+    "官网": "https://github.com/RainyGao-GitHub/DocSys",
+    "下载页": "https://github.com/RainyGao-GitHub/DocSys/releases",
+    "文档": "https://github.com/RainyGao-GitHub/DocSys/blob/master/README.md",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官方 README「全平台支持：Linux，Windows，Mac，麒麟、鸿蒙」；GitHub Release DocSys_V2.02.92 提供麒麟安装包 docsys-kirin-2.02.92.tar.gz 与 docsys-kirin-x64-2.02.92.tar.gz，更新说明写「新增麒麟 / Linux ARM64 安装包」。本轮飞腾抽样未见 MxsDoc。统信清单未勾选核验。",
+    "下载条件": "GitHub 官方 Release DocSys_V2.02.92（2026-11-26）公开下载。麒麟包 https://github.com/RainyGao-GitHub/DocSys/releases/download/DocSys_V2.02.92/docsys-kirin-2.02.92.tar.gz 本轮 HEAD 200、application/octet-stream、1112499911 字节。README 另给国内下载地址 http://mxsdoc.com/download/，本轮该站 TLS 连接失败未核。",
+    "去重键": "mxsdoc-docsys",
+    "备注": "2026-12-09 按官方 README 麒麟支持表述与 GitHub 麒麟安装包入库。Web 文档管理/知识库系统，启动后访问 http://localhost:8100/DocSystem，含管理后台。厂商公司全称本轮未核到，厂商栏暂记项目名。",
+    "资产号": 288,
+    "首次写入": "2026-12-09",
+    "直连下载": [
+      "https://github.com/RainyGao-GitHub/DocSys/releases/download/DocSys_V2.02.92/docsys-kirin-2.02.92.tar.gz",
+      "https://github.com/RainyGao-GitHub/DocSys/releases/download/DocSys_V2.02.92/docsys-kirin-x64-2.02.92.tar.gz"
+    ],
+    "直连核验时间": "2026-12-09T12:35:00+09:00"
   }
 ]
