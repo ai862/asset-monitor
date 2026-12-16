@@ -5546,5 +5546,47 @@
     "备注": "2026-12-10 入库。无现成安装包且适配仅自述，待核。",
     "资产号": 292,
     "首次写入": "2026-12-10"
+  },
+  {
+    "产品": "悦库企业网盘（免费版）",
+    "厂商": "青岛爱米云软件有限公司",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://www.ydisk.cn/",
+    "下载页": "https://www.ydisk.cn/download",
+    "文档": "https://docs.ydisk.cn/docs/manager/installServer/singleServer/linux",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网「功能对比」页：服务端支持常见的信创平台，包括国产麒麟系列（银河麒麟、中标麒麟）、统信UOS、中科方德、华为欧拉等；下载页 Linux 版写明支持X86、ARM架构的Linux系统（含国产系统）。本轮飞腾认证清单 newest desc 第 1、19–23 页抽样未见悦库条目。统信清单未勾选核验。",
+    "下载条件": "官网 Linux 单服务器部署文档给出在线安装命令 wget -O install.sh https://download.ydisk.cn/package/linux/install.sh，本轮 GET 该脚本 200（text/x-sh），脚本再取 https://download.ydisk.cn/package/linux/install.py（HEAD 200）。离线包表列「免费版 AMD64/ARM64」，下载按钮由页面脚本触发，未核到离线包直链；专业版标注需授权。Windows 版 7.4.1（2026-11-28）在下载页提供「点击下载」。",
+    "去重键": "yueku-ydisk",
+    "备注": "2026-12-16 入库。私有化企业网盘，Docker 容器部署，安装后通过 2020 端口访问 Web 网盘服务；有免费版，永久免费使用。",
+    "资产号": 293,
+    "首次写入": "2026-12-16",
+    "直连下载": [
+      "https://download.ydisk.cn/package/linux/install.sh"
+    ],
+    "直连核验时间": "2026-12-16T12:30:00+09:00"
+  },
+  {
+    "产品": "有生博大数据流引擎（DataFlow-Engine）",
+    "厂商": "有生博大/有生云",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "JavaEE",
+    "官网": "https://www.youshengyun.com/",
+    "下载页": "https://github.com/risesoft-y9/DataFlow-Engine",
+    "文档": "https://vue.youshengyun.com/files/dataflow/安装部署文档.pdf",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "GitHub README「信创兼容适配」表：操作系统 统信、麒麟、中科方德等；芯片 ARM体系、MIPS体系、X86体系；数据库 人大金仓、达梦、高斯等；中间件 东方通、金蝶、宝兰德等。本轮飞腾认证清单抽样未见。统信清单未勾选核验。",
+    "下载条件": "GPL-3.0 开源，GitHub risesoft-y9/DataFlow-Engine（本轮 200，最近推送 2026-11-12）与 Gitee risesoft-y9/y9-dataflow 公开源码；GitHub 无 Release 资产，需源码构建。安装部署文档 PDF 本轮 HEAD 200。",
+    "去重键": "risesoft-dataflow",
+    "备注": "2026-12-16 入库。数据集成/同步/交换引擎，分管理端（可视化 Web 界面）与执行端；可单独使用，也可依赖数字底座。同厂数字底座/工作流/网盘/邮件已分行在库。",
+    "资产号": 294,
+    "首次写入": "2026-12-16",
+    "直连下载": [],
+    "直连核验时间": "2026-12-16T12:30:00+09:00"
   }
 ]
