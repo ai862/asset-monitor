@@ -48,7 +48,7 @@
     "首次写入": "2026-09-09",
     "下载核验时间": "2026-10-20T14:34:09+08:00",
     "下载核验来源": "openrouter+browser",
-    "直连核验时间": "2026-12-15T19:53:27+08:00"
+    "直连核验时间": "2026-12-16T15:00:44+08:00"
   },
   {
     "产品": "NDS6000 配电监控平台",
@@ -87,7 +87,7 @@
     "备注": "垂直：楼宇自控 BMS；Sedona 编程工具+控制器内置 Web 配置页；非独立 SCADA 服务器；页面疑似登录/留资墙，未见公开直链；fetch fail: HTTP Error 403: Forbidden；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v",
     "资产号": 86,
     "首次写入": "2026-09-09",
-    "直连核验时间": "2026-12-15T19:53:27+08:00"
+    "直连核验时间": "2026-12-16T15:00:44+08:00"
   },
   {
     "产品": "EasyCVR",
@@ -110,7 +110,12 @@
     "首次写入": "2026-09-09",
     "下载核验时间": "2026-10-21T02:54:40+08:00",
     "下载核验来源": "openrouter+browser",
-    "直连核验时间": "2026-12-15T19:53:29+08:00"
+    "直连核验时间": "2026-12-16T15:08:39+08:00",
+    "直连下载": [
+      "https://download.tsingsee.com:65288/d/down/easycvr/3.8.1/EasyCVR-linux-3.8.1-2611161612.tar.gz?sign=S0Ly13sMn2h6nX2w-6JFxKDsq16eMv89ILL8294qRfI=:0",
+      "https://download.tsingsee.com:65288/d/down/easycvr/3.8.1/EasyCVR-aarch64-3.8.1-2611161635.tar.gz?sign=-JU_21fljRQlDF_Zs-u78hAicit5NpflhD_UiGrgVX8=:0",
+      "https://download.tsingsee.com:65288/d/down/easycvr/3.8.1/EasyCVR-windows-3.8.1-2611161555.zip?sign=IsQ_oiwepxkzUFW7j95_m8JIR8vTaq9-mQDV4LGRb58=:0"
+    ]
   },
   {
     "产品": "ThingsBoard CE",
