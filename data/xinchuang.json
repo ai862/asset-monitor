@@ -160,7 +160,7 @@
     "备注": "默认 HTTP 80/20020/20030。支持麒麟、UOS、鲲鹏/飞腾/龙芯/申威。；页面未解析到公开安装包直链；fetch fail: <urlopen error timed out>；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v；fetch fail: <urlopen error _ssl.c:994: The handshake operation timed out>；直连：安装包链接由官网 down.json 给出，但下载需先经 getCdnToken 取 auth_key，裸链返回 403，未写入",
     "资产号": 7,
     "首次写入": "2026-09-03",
-    "直连核验时间": "2026-12-16T15:08:39+08:00"
+    "直连核验时间": "2026-12-16T15:21:41+08:00"
   },
   {
     "产品": "通达 OA V13",
@@ -229,7 +229,13 @@
     "去重键": "qianxin-browser",
     "备注": "另有产品页 https://www.qianxin.com/product/detail/pid/468",
     "资产号": 10,
-    "首次写入": "2026-09-03"
+    "首次写入": "2026-09-03",
+    "直连下载": [
+      "https://dl-sec.qianxin.com/4daabcc9-a543-71ae/国密开发者专版/qaxbrowser_1.1.46401.52.exe",
+      "https://dl-sec.qianxin.com/4daabcc9-a543-71ae/国密开发者专版/qaxbrowser-safe-stable_1.0.46401.7-1_arm64.deb",
+      "https://dl-sec.qianxin.com/4daabcc9-a543-71ae/国密开发者专版/qaxbrowser-safe-stable_1.0.46401.7-1_mips64el.deb"
+    ],
+    "直连核验时间": "2026-12-16T15:21:42+08:00"
   },
   {
     "产品": "openGauss 社区版",
@@ -247,7 +253,13 @@
     "去重键": "opengauss",
     "备注": "不要当成 GaussDB 商用包。AArch64+x86，openEuler。",
     "资产号": 11,
-    "首次写入": "2026-09-03"
+    "首次写入": "2026-09-03",
+    "直连下载": [
+      "https://opengauss.obs.cn-south-1.myhuaweicloud.com/7.0.0/openEuler24.03/arm/openGauss-JDBC-7.0.0.tar.gz",
+      "https://opengauss.obs.cn-south-1.myhuaweicloud.com/7.0.0/openEuler24.03/arm/openGauss-ODBC-7.0.0-openEuler24.03-aarch64.tar.gz",
+      "https://opengauss.obs.cn-south-1.myhuaweicloud.com/7.0.0/openEuler24.03/arm/openGauss-Python-7.0.0-openEuler24.03-aarch64.tar.gz"
+    ],
+    "直连核验时间": "2026-12-16T15:21:44+08:00"
   },
   {
     "产品": "PolarDB-X 社区版",
@@ -628,7 +640,7 @@
     "备注": "thunisoft.com 本次被盾拦截。控制台 tas-console。",
     "资产号": 31,
     "首次写入": "2026-09-03",
-    "下载核验时间": "2026-12-15T19:51:46+08:00",
+    "下载核验时间": "2026-12-16T15:19:24+08:00",
     "下载核验来源": "openrouter+browser"
   },
   {
@@ -858,7 +870,7 @@
     "备注": "知名信创 OA，商务墙。万户已有 FlexOffice 行，未重复建 ezOFFICE。",
     "资产号": 43,
     "首次写入": "2026-09-03",
-    "下载核验时间": "2026-12-15T19:52:15+08:00",
+    "下载核验时间": "2026-12-16T15:20:01+08:00",
     "下载核验来源": "openrouter+browser"
   },
   {
@@ -1066,7 +1078,7 @@
     "备注": "签章系统 + B/S 接口。纯客户端阅读器本应跳过。；页面未解析到公开安装包直链",
     "资产号": 54,
     "首次写入": "2026-09-03",
-    "下载核验时间": "2026-12-15T19:53:02+08:00",
+    "下载核验时间": "2026-12-16T15:21:13+08:00",
     "下载核验来源": "openrouter+browser",
     "直连核验时间": "2026-10-23T03:12:54+08:00"
   },
