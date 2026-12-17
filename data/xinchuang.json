@@ -5612,5 +5612,50 @@
     "首次写入": "2026-12-16",
     "直连下载": [],
     "直连核验时间": "2026-12-16T12:30:00+09:00"
+  },
+  {
+    "产品": "见川智视 UVP-GB28181 视频接入平台",
+    "厂商": "见川智视",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://uvplatform.com/",
+    "下载页": "https://uvplatform.com/downloads/uvp-gb28181",
+    "文档": "https://uvplatform.com/manuals/uvp-gb28181-linux",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网下载页 Linux 部署教程「环境要求」写明：x86_64 或 aarch64，glibc 2.28 及以上（银河麒麟 V10 SP2、统信 UOS、openEuler 等国产系统均可）；防火墙示例分别给出 firewalld（银河麒麟 / openEuler / RHEL 系）与 ufw（Ubuntu / 统信 UOS）。提供 Linux arm64 独立部署包与 arm64 Docker 包。本轮飞腾认证清单 newest desc 第 1、24–28 页抽样未见见川智视条目。统信清单未勾选核验。",
+    "下载条件": "官网下载页公开列出 v1.2.2（2026-12-17）Linux amd64/arm64、Windows amd64 与 Docker 包，无需登录；安装包托管在 Gitee Frank-Coding/uvp-gb28181 Releases（MIT）。本轮 HEAD https://gitee.com/Frank-Coding/uvp-gb28181/releases/download/v1.2.2/uvp-gb28181-linux-amd64-1.2.2.tar.gz 与 …-linux-arm64-1.2.2.tar.gz 均返回 200（application/gzip）。Gitee 仓库最近推送 2026-12-17。",
+    "去重键": "uvp-gb28181",
+    "备注": "2026-12-17 入库。开源国标 GB28181 视频接入与管理平台（Go + Vue 3 + ZLMediaKit），独立部署包自带 SQLite、Redis、ZLMediaKit 与 nginx；启动后浏览器访问 http://<本机IP>:51000 打开 Web 管理页面。由个人开发者维护的开源项目。",
+    "资产号": 295,
+    "首次写入": "2026-12-17",
+    "直连下载": [
+      "https://gitee.com/Frank-Coding/uvp-gb28181/releases/download/v1.2.2/uvp-gb28181-linux-amd64-1.2.2.tar.gz",
+      "https://gitee.com/Frank-Coding/uvp-gb28181/releases/download/v1.2.2/uvp-gb28181-linux-arm64-1.2.2.tar.gz"
+    ],
+    "直连核验时间": "2026-12-17T11:50:00+08:00"
+  },
+  {
+    "产品": "LangChat 开源版（AI Agent 应用平台）",
+    "厂商": "LangChat Agentic Team",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "JavaEE",
+    "官网": "https://www.langchat.cn/",
+    "下载页": "https://www.langchat.cn/opensource",
+    "文档": "https://www.langchat.cn/xinchuang",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网「信创」页写明 LangChat Agentic 已完成国产操作系统与 ARM64 / x86_64 双架构的端到端适配验证：操作系统「已完成麒麟 V11 与 V10 两个版本的部署验证，其他国产操作系统同样可以兼容运行」，处理器 ARM64（鲲鹏、飞腾等）与 x86_64；实测环境为麒麟 Kylin V11 / V10（ARM64）+ 毕昇 JDK 17。价格页区分「LangChat 开源版（Apache-2.0）」与「LangChat Agentic 商业版」，信创页未把麒麟验证限定为商业版。本轮飞腾认证清单抽样未见 LangChat 条目。统信清单未勾选核验。",
+    "下载条件": "官网开源版页指向 GitHub LangChat/langchat（Apache-2.0，默认分支 next，最近推送 2026-09-27）与 Gitee langchat/langchat 镜像，公开源码，需自行构建；源码包 https://github.com/LangChat/langchat/archive/refs/heads/main.zip 本轮返回 200（application/zip）。",
+    "去重键": "langchat",
+    "备注": "2026-12-17 入库。Java（SpringBoot3）+ Vue3 企业级 AI Agent 应用平台，含智能体构建、知识库 RAG、智能问数、Skills/MCP、用户角色 RBAC，带 Web 管理界面。信创验证页面以 Agentic 名义描述，开源版在麒麟上的一致性未单独声明。",
+    "资产号": 296,
+    "首次写入": "2026-12-17",
+    "直连下载": [
+      "https://github.com/LangChat/langchat/archive/refs/heads/main.zip"
+    ],
+    "直连核验时间": "2026-12-17T11:50:00+08:00"
   }
 ]
