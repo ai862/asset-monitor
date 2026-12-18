@@ -5657,5 +5657,71 @@
       "https://github.com/LangChat/langchat/archive/refs/heads/main.zip"
     ],
     "直连核验时间": "2026-12-17T11:50:00+08:00"
+  },
+  {
+    "产品": "TOMEXAM 网络考试系统（免费版）",
+    "厂商": "南京致汇达网络科技有限公司",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "JavaEE",
+    "官网": "https://www.tomexam.com/",
+    "下载页": "https://www.tomexam.com/free.xhtml",
+    "文档": "https://www.tomexam.com/blog-detail.xhtml?bid=a426f85f-b6ac-471a-8d9e-b34d4f5ec596",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网免费版下载页「产品介绍」写明 TOMEXAM 是基于 Java 的网络考试系统，支持 Windows、Linux、国产操作系统（麒麟、统信等）；系统要求列出「国产操作系统 (麒麟、统信等)」。下载区单列「国产信创 Linux (aarch64)」，说明适用于 ARM 架构处理器（鲲鹏、飞腾系列等）。安装博客「安装TOMEXAM免费版6.0」Linux 步骤注明包括国产系统（麒麟、统信等）。本轮飞腾认证清单 newest desc 第 1、29–33 页抽样未见 TOMEXAM 条目。统信清单未勾选核验。",
+    "下载条件": "官网免费版下载页公开列出 V6.0（2026-08-01）Windows、Linux (X64)、国产信创 Linux (aarch64) 三个包，下载按钮无需登录。本轮 HEAD 阿里云 OSS 直链 tomexam-free-v6-linux.zip（119,831,524 字节）与 tomexam-free-v6-linux-aarch64.zip（119,432,085 字节）均返回 200（application/zip），Last-Modified 2026-11-06。",
+    "去重键": "tomexam-free",
+    "备注": "2026-12-18 入库。Java 网络/局域网考试系统，私有化部署，管理员通过浏览器组织考试，考生浏览器答题；解压后 Linux 执行 run.sh 启动。免费版为功能受限版本。",
+    "资产号": 297,
+    "首次写入": "2026-12-18",
+    "直连下载": [
+      "https://tomexam.oss-cn-hangzhou.aliyuncs.com/free/tomexam-free-v6-linux.zip",
+      "https://tomexam.oss-cn-hangzhou.aliyuncs.com/free/tomexam-free-v6-linux-aarch64.zip"
+    ],
+    "直连核验时间": "2026-12-18T11:30:35+08:00"
+  },
+  {
+    "产品": "DBX（数据库管理工具，Docker Web 版）",
+    "厂商": "DBX / t8y2（开源社区）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://dbxio.com/cn",
+    "下载页": "https://dbxio.com/cn",
+    "文档": "https://dbxio.com/cn/docs/getting-started",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网下载区「Linux 浏览器版」标注「适用于麒麟、统信 UOS 等 Linux 发行版」；官方文档「快速开始」写明「银河麒麟 V10、统信 UOS 等系统推荐通过星火应用商店安装」。支持达梦、人大金仓、openGauss 等数据库。本轮飞腾认证清单抽样未见 DBX 条目。统信清单未勾选核验。",
+    "下载条件": "官网公开提供 Linux amd64/arm64 AppImage 等安装包，无需登录；本轮 GET https://dl.dbxio.com/releases/stable/v0.6.83/DBX_0.6.83_arm64.AppImage 返回 200（126,388,744 字节）。Web 形态为官方 Docker 镜像 t8y2/dbx:latest（国内镜像 docker.cnb.cool/dbxio.com/dbx:latest），Docker Hub manifest 列表含 amd64 与 arm64。GitHub t8y2/dbx（Apache-2.0）最近推送 2026-12-18。",
+    "去重键": "dbx",
+    "备注": "2026-12-18 入库。轻量开源数据库管理工具（约 25MB，100+ 数据库引擎），主体是桌面客户端；Docker 版本部署在服务器上通过浏览器访问（端口 4224，可用 DBX_PASSWORD 设置 Web 登录密码），据此按 Web 服务收录。麒麟/统信表述针对 Linux 浏览器版/桌面安装，Docker Web 版在国产系统上的表现未单独声明。",
+    "资产号": 298,
+    "首次写入": "2026-12-18",
+    "直连下载": [
+      "https://dl.dbxio.com/releases/stable/v0.6.83/DBX_0.6.83_arm64.AppImage",
+      "https://dl.dbxio.com/releases/stable/v0.6.83/DBX_0.6.83_amd64.AppImage"
+    ],
+    "直连核验时间": "2026-12-18T11:30:35+08:00"
+  },
+  {
+    "产品": "GitFox 开源版（代码托管与 DevOps 平台）",
+    "厂商": "渠成极客软件（青岛）有限公司（禅道团队）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://www.gitfox.net/",
+    "下载页": "https://gitfox.net/page/download.mhtml",
+    "文档": "https://www.gitfox.net/book/open-source/40.html",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网文档「产品简介」写明「全栈信创适配：适配国产化软硬件生态，兼容鲲鹏、飞腾、龙芯国产芯片，银河麒麟、统信 UOS 操作系统，达梦、OceanBase 数据库」；同页称「开源版能力扎实：内置空间、代码库、流水线、扫描、制品库、应用六大核心模块」，但信创段落未明确区分开源版与企业版。本轮飞腾认证清单抽样未见 GitFox 条目。统信清单未勾选核验。",
+    "下载条件": "官网下载页列出开源版 1.3.0，Linux/Windows 安装包标「请期待」，提供官方 Docker 安装：docker run … hub.zentao.net/app/gitfox-oss:oss，及 GitHub easysoft/gitfox 源码。本轮匿名 token 读取 hub.zentao.net 镜像索引成功，仅含 linux/amd64（未见 arm64），因此鲲鹏/飞腾 ARM 部署未核到官方镜像，状态记为待核。GitHub easysoft/gitfox-server 最近推送 2026-11-17。",
+    "去重键": "gitfox-oss",
+    "备注": "2026-12-18 入库（待核）。Go 编写的开源代码托管与 DevOps 平台，Web 界面端口 3000。待核点：官方开源镜像仅 amd64；信创适配表述是否覆盖开源版。",
+    "资产号": 299,
+    "首次写入": "2026-12-18",
+    "直连下载": [],
+    "直连核验时间": "2026-12-18T11:30:35+08:00"
   }
 ]
