@@ -5727,5 +5727,51 @@
     "首次写入": "2026-12-18",
     "直连下载": [],
     "直连核验时间": "2026-12-18T11:30:35+08:00"
+  },
+  {
+    "产品": "RaccoonX（原 DBCheck，数据库巡检运维平台）",
+    "厂商": "RaccoonX / fiyo（开源社区）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://raccoonx.cn/",
+    "下载页": "https://github.com/fiyo/DBCheck/releases",
+    "文档": "https://github.com/fiyo/DBCheck",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "GitHub fiyo/DBCheck（Apache-2.0）README 专设「Kylin / ARM64 domestic server deployment」章节：官方 Docker 镜像为多架构（linux/amd64 + linux/arm64），说明鲲鹏 920 / 飞腾 S2500、S5000C 上报 aarch64 的麒麟服务器可直接使用，并注明银河麒麟 V10 SP3 内核 4.19.90 满足要求；Linux 原生包分 x86_64 与 aarch64，分别标注 Galaxy Kylin V10 SP3 x86_64 与「Kunpeng 920 / Phytium, Kylin V10 arm64」。支持达梦 DM8、人大金仓、IvorySQL、UXDB、GBase 8s 等国产数据库。本轮飞腾认证清单 newest desc 第 1、34–38 页抽样未见 RaccoonX 条目。统信清单未勾选核验。",
+    "下载条件": "GitHub Releases 公开发布 Linux 原生包与多架构 Docker 镜像，无需登录。本轮 HEAD v26.12.20.0（2026-12-20 发布）的 RaccoonX-Linux-aarch64 包经 302 跳转后返回 200（API 记录 225,100,852 字节），同版本另有 x86_64 包。仓库最近推送 2026-12-21。",
+    "去重键": "raccoonx-dbcheck",
+    "备注": "2026-12-21 入库。开源数据库巡检与运维平台（Flask WebUI，默认端口 5003），覆盖 22 种数据库、巡检报告、定时任务、远程 SSH 终端等；Docker Compose 或解压原生包执行 start.sh 后通过浏览器访问。",
+    "资产号": 300,
+    "首次写入": "2026-12-21",
+    "直连下载": [
+      "https://github.com/fiyo/DBCheck/releases/download/v26.12.20.0/RaccoonX-Linux-aarch64-v26.12.20.0.tar.gz",
+      "https://github.com/fiyo/DBCheck/releases/download/v26.12.20.0/RaccoonX-Linux-x86_64-v26.12.20.0.tar.gz"
+    ],
+    "直连核验时间": "2026-12-21T11:40:00+08:00"
+  },
+  {
+    "产品": "灵当CRM（客户管理系统，含信创 aarch64 安装包）",
+    "厂商": "上海灵当信息科技有限公司",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://www.71mis.com/",
+    "下载页": "https://www.71mis.com/download/latest/",
+    "文档": "https://ol2bzm.helplook.com/docs/AQgjI4r5",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官方帮助中心「Linux安装部署」写明服务器操作系统「国产统信UOS、麒麟、方德等系统也都可以支持」，并说明 ARM 平台安装包替换为 lingdangcrm-269a9e-xinchuang-aarch64.zip；官网「运行环境」页单列「信创服务器」，操作系统推荐「国产统信UOS、麒麟、方德、OpenCloudOS等」，中间件列 Tengine、东方通、宝兰德。本轮飞腾认证清单抽样未见灵当条目。统信清单未勾选核验。",
+    "下载条件": "官网下载中心公开列出 V10.0.4.2 / V9.0.1.5 等安装包；帮助文档给出的一键安装包直链本轮带官网 Referer 的 HEAD 均返回 200（application/zip）：linux-x86_64 包 1,813,234,408 字节、xinchuang-aarch64 包 1,146,890,438 字节，Last-Modified 2026-12-17。不带 Referer 时直链返回 403。",
+    "去重键": "lingdang-crm",
+    "备注": "2026-12-21 入库。PHP + Nginx + MySQL 的 B/S 客户管理系统，面向中小企业，安装后通过浏览器访问 IP/crm。安装包自带 Mysql、Nginx、PHP。帮助文档提到安装后的「注册/授权注册」，免费使用范围与授权限制未逐项核实。",
+    "资产号": 301,
+    "首次写入": "2026-12-21",
+    "直连下载": [
+      "https://www.71mis.cn/downlist/products/lingdangcrm-269a9e-xinchuang-aarch64.zip",
+      "https://www.71mis.cn/downlist/products/lingdangcrm-269a9e-linux-x86_64.zip"
+    ],
+    "直连核验时间": "2026-12-21T11:40:00+08:00"
   }
 ]
