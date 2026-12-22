@@ -5773,5 +5773,51 @@
       "https://www.71mis.cn/downlist/products/lingdangcrm-269a9e-linux-x86_64.zip"
     ],
     "直连核验时间": "2026-12-21T11:40:00+08:00"
+  },
+  {
+    "产品": "WGLOG 日志审计系统",
+    "厂商": "西安图安云算信息科技有限公司（WGCLOUD 团队）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "JavaEE",
+    "官网": "https://www.wgstart.com/wglog/docs.html",
+    "下载页": "https://www.wgstart.com/wglog/docs.html",
+    "文档": "https://www.wgstart.com/wglog/docs1.html",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "WGLOG 官方「常见使用问题」第 4 条「WGLOG 支持部署到国产操作系统（信创环境）上运行吗」链接到同站 issues/docs64.html，该页写明可部署在麒麟OS、统信UOS、龙芯MIPS、飞腾CPU、海光CPU、兆芯CPU、鲲鹏OS、深度deepin、凝思、龙蜥Anolis 等环境，并注明飞腾 CPU 及 aarch64 麒麟使用 ARM 版 agent；该说明页标题为 WGCLOUD，WGLOG 常见问题注明排查方式与 WGCLOUD 相同。WGLOG 安装说明另提到 server 端部署在 ARM64 平台时需替换守护进程，数据库可用国产金仓 KingbaseES 替代 MongoDB。同厂商 WGCLOUD 已入库（wgcloud）。本轮飞腾认证清单 newest desc 第 1、39–48 页抽样未见 WGLOG 条目。统信清单未勾选核验。",
+    "下载条件": "官网 WGLOG 下载页公开列出 v2.3.2 安装包，无需登录。本轮 HEAD wglog-v2.3.2.tar.gz 返回 200（application/octet-stream，155,258,399 字节），wglog-v2.3.2.zip 返回 200（155,741,932 字节），linux-arm64 agent 包返回 200（5,191,272 字节），Last-Modified 均为 2026-12-19。",
+    "去重键": "wglog",
+    "备注": "2026-12-22 入库。日志审计系统（Java server + 多平台 agent），server 依赖 MongoDB（可用金仓替代）；安装说明有「启动访问server页面」步骤，部署完成后通过浏览器访问管理页面。免费使用的主机数量与授权限制未逐项核实。",
+    "资产号": 302,
+    "首次写入": "2026-12-22",
+    "直连下载": [
+      "https://www.wgstart.com/wglog/download/2.3.2/wglog-v2.3.2.tar.gz",
+      "https://www.wgstart.com/wglog/download/2.3.2/wglog-v2.3.2.zip",
+      "https://www.wgstart.com/wglog/download/2.3.2/wglog-agent-linux-arm64-v2.3.2.tar.gz"
+    ],
+    "直连核验时间": "2026-12-22T11:41:56+08:00"
+  },
+  {
+    "产品": "芒果网络考试系统（银河麒麟版，含网页考试终端）",
+    "厂商": "长沙摩戈软件科技有限公司",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "http://www.mogosoft.cn/",
+    "下载页": "http://www.mogosoft.cn/index.php?id=download-center",
+    "文档": "http://www.mogosoft.cn/index.php?id=2455",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "官网产品页「芒果网络考试系统-银河麒麟版-V3.5」写明适配银河麒麟 kylin V10 国防版/桌面版/服务器版操作系统、统信UOS，以及 arm 架构芯片（飞腾、海思）、x86 架构芯片（海光、兆芯）；包内用户手册写明「适配国产银河麒麟 kylin V10 桌面操作系统……同时可针对平台编译，支持 UOS(统信)、linux、ubuntu、windows 等操作系统」。本轮飞腾认证清单抽样未见芒果条目。统信清单未勾选核验。",
+    "下载条件": "官网下载中心公开列出「芒果网络考试系统V3.5.0-银河麒麟国防版kylinV10-飞腾arm64」（页面标注版本 V3.6），无需登录。本轮下载 http://www.mogosoft.cn/index.php?c=download&id=837 返回 200（177,109,047 字节），文件名 芒果网络考试系统-kylin版-V3.5.zip；zip 内含 考务管理_3.6_arm64.deb、考试终端_3.6_arm64.deb、安装使用说明.txt、用户手册 PDF 与导入模板。",
+    "去重键": "mogosoft-mango-exam-kylin",
+    "备注": "2026-12-22 入库，状态待核。局域网考试系统，考务管理端与考试终端为桌面 deb 程序；安装说明写明系统自带网页考试端，启动考试服务后浏览器访问 http://主机IP:8080 即可打开，用户手册称网页考试终端为 V3.4 新增。Web 服务仅为考生网页考试端，管理端是否有 Web 界面未核实；手册写明未注册时只能录入 5 名考生且部分功能受限，注册需向公司申请 u-key、许可证或激活码。",
+    "资产号": 303,
+    "首次写入": "2026-12-22",
+    "直连下载": [
+      "http://www.mogosoft.cn/index.php?c=download&id=837"
+    ],
+    "直连核验时间": "2026-12-22T11:41:56+08:00"
   }
 ]
