@@ -5819,5 +5819,50 @@
       "http://www.mogosoft.cn/index.php?c=download&id=837"
     ],
     "直连核验时间": "2026-12-22T11:41:56+08:00"
+  },
+  {
+    "产品": "Unione Cloud 低代码开发平台（unione）",
+    "厂商": "unione-cloud（开源组织，联系邮箱 unione-cloud@163.com）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "JavaEE",
+    "官网": "https://github.com/unione-cloud/unione",
+    "下载页": "https://github.com/unione-cloud/unione/releases",
+    "文档": "https://gitee.com/unione-cloud/unione",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "GitHub 仓库 README「环境支持」写明操作系统支持 Windows、macOS、Linux、debian、中标麒麟、银河麒麟、统信UOS、openEuler、Deepin 等，并提到支持国产操作系统 arm 架构；「数据库支持」列达梦、人大金仓、TDSQL、GaussDb。仅项目自述，未见认证清单。本轮飞腾认证清单 newest desc 第 1、49–53 页抽样未见 Unione 条目。统信清单未勾选核验。",
+    "下载条件": "GitHub/Gitee 公开源码（Apache-2.0），有 tag-release-1.0.1、tag-release-1.0.0 标签，GitHub Releases 无附件，需按 README 用 JDK 21 + Maven 构建；前端另在 unione-admin-vue 仓库。本轮下载源码包 https://github.com/unione-cloud/unione/archive/refs/tags/tag-release-1.0.1.tar.gz 返回 200（application/x-gzip，9,560,142 字节，556 个条目）。",
+    "去重键": "unione-cloud",
+    "备注": "2026-12-23 入库，状态待核。Spring Boot 3.4 + Spring Cloud 微服务低代码平台，含统一门户、系统管理、权限、多租户、工作流；README 写明启动后浏览器访问 http://localhost:8080/portal 管理后台。待核点：GitHub 约 10 star，默认分支最近提交 2026-06-30（pushed_at 2026-10-10），无预编译安装包或官方 Docker 镜像，信创适配仅 README 自述。",
+    "资产号": 304,
+    "首次写入": "2026-12-23",
+    "直连下载": [
+      "https://github.com/unione-cloud/unione/archive/refs/tags/tag-release-1.0.1.tar.gz"
+    ],
+    "直连核验时间": "2026-12-23T11:31:02+08:00"
+  },
+  {
+    "产品": "党建智办 PartyOps（局域网党务协同工作台）",
+    "厂商": "linsky-dev（GitHub 开源项目，官网 partyops.cn）",
+    "状态": "待核",
+    "层": "OA/门户",
+    "内核系": "自研",
+    "官网": "https://partyops.cn/",
+    "下载页": "https://partyops.cn/classic/#download",
+    "文档": "https://github.com/linsky-dev/PartyOps",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "GitHub README 发布说明列出「麒麟 ARM64 完整候选（2026-10-16）」，验证环境为官方银河麒麟桌面 V10 SP1 2503 / aarch64；安装包表中 PartyOps_1.4.5-rc.6_linux_amd64.deb 对应「UOS 桌面专业版 20（1070）/ x86_64」，并有「麒麟 / UOS / deepin / openEuler」小节。官网下载区按「统信 UOS · AMD64（DEB）」「银河麒麟 · ARM64 诊断测试版（DEB）」「openEuler · x86_64/aarch64（RPM）」列出安装包。本轮飞腾认证清单抽样未见 PartyOps 条目。统信清单未勾选核验。",
+    "下载条件": "GitHub Releases 公开提供安装包（GPL-3.0），无需登录。本轮 HEAD v1.4.5-rc.6 的 PartyOps_1.4.5-rc.6_linux_arm64_kylin-full-20261016.deb 返回 200（352,447,304 字节），PartyOps_1.4.5-rc.6_linux_amd64.deb（UOS 桌面专业版 20）返回 200（366,480,042 字节）。官网 1.4.6-rc.1 包标注 BUILD_ONLY_UNVERIFIED / DIAGNOSTIC_ONLY，正式签名待完成。",
+    "去重键": "partyops",
+    "备注": "2026-12-23 入库，状态待核。基层党务办公：待办、组织生活、党员发展、材料档案与局域网文件协同；一台主机保存数据库（SQLite）和附件并提供服务，README 安装说明写明局域网地址就绪后可用浏览器访问，协同电脑经主机中转阅读文件。待核点：产品自称「本地工作台」，协同机需安装客户端并配对，纯浏览器访问范围未完全核实；当前版本均为候选测试版（rc），GitHub 约 16 star。",
+    "资产号": 305,
+    "首次写入": "2026-12-23",
+    "直连下载": [
+      "https://github.com/linsky-dev/PartyOps/releases/download/v1.4.5-rc.6/PartyOps_1.4.5-rc.6_linux_arm64_kylin-full-20261016.deb",
+      "https://github.com/linsky-dev/PartyOps/releases/download/v1.4.5-rc.6/PartyOps_1.4.5-rc.6_linux_amd64.deb"
+    ],
+    "直连核验时间": "2026-12-23T11:31:02+08:00"
   }
 ]
