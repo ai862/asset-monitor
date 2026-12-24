@@ -5864,5 +5864,27 @@
       "https://github.com/linsky-dev/PartyOps/releases/download/v1.4.5-rc.6/PartyOps_1.4.5-rc.6_linux_amd64.deb"
     ],
     "直连核验时间": "2026-12-23T11:31:02+08:00"
+  },
+  {
+    "产品": "Admin.NET 通用权限开发框架（.NET）",
+    "厂商": "zuohuaijun（开源作者，Gitee/GitHub）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://adminnet.top/",
+    "下载页": "https://gitee.com/zuohuaijun/Admin.NET",
+    "文档": "https://github.com/zuohuaijun/Admin.NET",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "Gitee/GitHub README「框架介绍」写明「完美适配国产化软硬件环境，支持国产中间件、国产数据库、麒麟操作系统、Windows、Linux部署使用」，并集成国密 SM2/SM3/SM4 插件；官网 adminnet.top 特性「国密信创」写「适配国产化软硬件环境」。仅项目自述，未见认证清单。本轮飞腾认证清单 newest desc 第 1、54–58 页抽样未见 Admin.NET 条目。统信清单未勾选核验。",
+    "下载条件": "Gitee/GitHub 公开源码（MIT/Apache 双许可文件），默认分支 v2，需自行编译（.NET + pnpm 前端），仓库含 docker/docker-compose.yml（nginx + 后端，访问入口 http://ip:9100）。本轮下载源码包 https://github.com/zuohuaijun/Admin.NET/archive/refs/heads/v2.zip 返回 200（application/zip，42,466,939 字节，1961 个文件）；Gitee v2 源码包同样返回 200（42,623,919 字节）。",
+    "去重键": "adminnet-zuohuaijun",
+    "备注": "2026-12-24 入库，状态待核。.NET 8/10（Furion/SqlSugar）+ Vue3/Element-plus 前后端分离后台管理框架，含用户、机构、角色、菜单、多租户、日志等，README 提供演示环境 demo.adminnet.top。待核点：GitHub 约 433 star，GitHub v2 最近提交 2026-01-30；Gitee pushed_at 2026-11-02，但 Gitee 最近提交记录为 2025-06-24，维护活跃度待确认；无预编译安装包，信创适配仅 README/官网自述。",
+    "资产号": 306,
+    "首次写入": "2026-12-24",
+    "直连下载": [
+      "https://github.com/zuohuaijun/Admin.NET/archive/refs/heads/v2.zip"
+    ],
+    "直连核验时间": "2026-12-24T11:31:12+08:00"
   }
 ]
