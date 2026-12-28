@@ -5886,5 +5886,27 @@
       "https://github.com/zuohuaijun/Admin.NET/archive/refs/heads/v2.zip"
     ],
     "直连核验时间": "2026-12-24T11:31:12+08:00"
+  },
+  {
+    "产品": "xadmin 权限管理系统（Django + Vue3）",
+    "厂商": "nineaiyu（开源作者，GitHub）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/nineaiyu/xadmin-server",
+    "下载页": "https://github.com/nineaiyu/xadmin-server",
+    "文档": "https://github.com/nineaiyu/xadmin-server/blob/main/docs/ops/deployment-docker.md",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库文档 docs/ops/deployment-docker.md 第 7 节「国产化适配要点」写明：镜像已多架构构建（linux/amd64 + linux/arm64），鲲鹏/飞腾等 ARM 环境直接拉取；操作系统「银河麒麟/统信 UOS 等可运行 arm64 容器环境直接使用」。仅项目文档自述，未见飞腾/统信认证清单。本轮飞腾认证清单 newest desc 第 1、64–68 页抽样未见 xadmin 条目。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开源码（MIT），可用 Docker Compose 部署，浏览器入口 README 写明 http://127.0.0.1:8848。本轮下载源码包 https://github.com/nineaiyu/xadmin-server/archive/refs/heads/main.zip 返回 200（application/zip，9,955,028 字节，2552 个文件），包内含 Dockerfile 与 docker-compose.yml。Release v5.1.1 附件为 openapi.json、quick_start.sh、sbom，无独立安装包。",
+    "去重键": "xadmin-nineaiyu",
+    "备注": "2026-12-28 入库，状态待核。Django + Vue3 的 RBAC 权限和数据权限管理系统，前端仓库 nineaiyu/xadmin-client。README 提供线上演示 https://xadmin.dvcloud.xin/。GitHub 约 218 star，pushed_at 2026-12-23，未归档。待核点：信创适配仅仓库部署文档自述，无预编译安装包。",
+    "资产号": 307,
+    "首次写入": "2026-12-28",
+    "直连下载": [
+      "https://github.com/nineaiyu/xadmin-server/archive/refs/heads/main.zip"
+    ],
+    "直连核验时间": "2026-12-28T11:33:24+08:00"
   }
 ]
