@@ -160,7 +160,7 @@
     "备注": "默认 HTTP 80/20020/20030。支持麒麟、UOS、鲲鹏/飞腾/龙芯/申威。；页面未解析到公开安装包直链；fetch fail: <urlopen error timed out>；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v；fetch fail: <urlopen error _ssl.c:994: The handshake operation timed out>；直连：安装包链接由官网 down.json 给出，但下载需先经 getCdnToken 取 auth_key，裸链返回 403，未写入",
     "资产号": 7,
     "首次写入": "2026-09-03",
-    "直连核验时间": "2026-12-28T03:37:11+08:00"
+    "直连核验时间": "2026-12-28T15:05:05+08:00"
   },
   {
     "产品": "通达 OA V13",
@@ -278,7 +278,7 @@
     "备注": "官方环境表含 KylinOS V10、UOS V20、ARM64。；页面疑似登录/留资墙，未见公开直链；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v",
     "资产号": 12,
     "首次写入": "2026-09-03",
-    "直连核验时间": "2026-12-28T03:37:12+08:00"
+    "直连核验时间": "2026-12-28T15:05:07+08:00"
   },
   {
     "产品": "TiDB 社区版",
@@ -292,12 +292,12 @@
     "Web服务": true,
     "统信清单": false,
     "适配信号": "银河麒麟 V10 SP1–SP3、统信 UOS V20、ARM64",
-    "下载条件": "官网社区版 / TiUP；直连：页面未解析到公开安装包直链",
+    "下载条件": "官网社区版 / TiUP；直连：页面未解析到公开安装包直链；直连：fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "去重键": "tidb",
-    "备注": "官方支持银河麒麟 V10、统信 UOS V20、ARM64。；页面未解析到公开安装包直链",
+    "备注": "官方支持银河麒麟 V10、统信 UOS V20、ARM64。；页面未解析到公开安装包直链；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v",
     "资产号": 13,
     "首次写入": "2026-09-03",
-    "直连核验时间": "2026-12-28T03:37:14+08:00"
+    "直连核验时间": "2026-12-28T15:05:15+08:00"
   },
   {
     "产品": "GBase 8s",
