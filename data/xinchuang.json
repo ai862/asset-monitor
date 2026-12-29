@@ -5908,5 +5908,50 @@
       "https://github.com/nineaiyu/xadmin-server/archive/refs/heads/main.zip"
     ],
     "直连核验时间": "2026-12-28T11:33:24+08:00"
+  },
+  {
+    "产品": "HFish 免费蜜罐平台（社区版）",
+    "厂商": "北京微步在线科技有限公司",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://hfish.net",
+    "下载页": "https://hfish.net/#/2-2-linux",
+    "文档": "https://hfish.net/#/down",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "GitHub 仓库 hacklcx/HFish 的 README 写明：跨平台多架构，支持 Linux x32/x64/ARM、Windows，以及多种国产操作系统，支持龙芯、海光、飞腾、鲲鹏、腾云、兆芯等国产 CPU。发版说明 v3.3.5（2024-07-16）写「支持国产化，兼容 ARM64 类型的节点」。官方 Linux 安装说明提供 ARM64 离线包。未见飞腾/统信认证清单条目。本轮飞腾认证清单 newest desc 第 1、69–73 页抽样未见 HFish。统信清单未勾选核验。",
+    "下载条件": "官网文档公开离线安装包，无需登录。本轮 HEAD https://hfish.cn-bj.ufileos.com/hfish-3.3.5-linux-amd64.tgz 返回 200（application/x-compressed，123,460,788 字节，Last-Modified 2024-07-16）；https://hfish.cn-bj.ufileos.com/hfish-3.3.5-linux-arm64.tgz 返回 200（121,959,199 字节）。一键脚本 https://hfish.net/webinstall.sh 返回 200。文档另提供 Docker 镜像 threatbook/hfish-server。GitHub 仓库本身只有文档，无 Release 附件。2021 年起宣布闭源共享、免费授权。",
+    "去重键": "hfish",
+    "备注": "2026-12-29 入库，状态可下。社区型免费蜜罐，B/S 架构，管理端 Web 入口文档写明 https://[ip]:4433/web/。GitHub 约 4571 star，pushed_at 2026-03-13，未归档。安装包版本仍为 3.3.5（2024-07）。",
+    "资产号": 308,
+    "首次写入": "2026-12-29",
+    "直连下载": [
+      "https://hfish.cn-bj.ufileos.com/hfish-3.3.5-linux-amd64.tgz",
+      "https://hfish.cn-bj.ufileos.com/hfish-3.3.5-linux-arm64.tgz"
+    ],
+    "直连核验时间": "2026-12-29T11:35:00+08:00"
+  },
+  {
+    "产品": "POETIZE 最美博客（LeapYa 维护版）",
+    "厂商": "LeapYa（GitHub 开源维护者）",
+    "状态": "待核",
+    "层": "OA/门户",
+    "内核系": "JavaEE",
+    "官网": "https://github.com/LeapYa/awesome-poetize-open",
+    "下载页": "https://github.com/LeapYa/awesome-poetize-open",
+    "文档": "https://github.com/LeapYa/awesome-poetize-open",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README「系统兼容性测试结果」写明：其他支持的系统包括麒麟、统信UOS、Deepin、openEuler 等主流 Linux 发行版均已测试通过。仅项目 README 自述，未见飞腾/统信认证清单。本轮飞腾认证清单 newest desc 第 1、69–73 页抽样未见 POETIZE 条目。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开源码（AGPL-3.0），README 提供一键安装脚本 https://install.leapya.com 与 docker-compose 部署。本轮下载源码包 https://github.com/LeapYa/awesome-poetize-open/archive/refs/heads/main.zip 返回 200（application/zip，123,469,767 字节，2092 个文件），包内含 docker-compose.yml 及 docker/poetize-web、docker/poetize-admin 等 Dockerfile。Release 标签无独立安装包附件。安装脚本 https://install.leapya.com 返回 200（text/plain）。",
+    "去重键": "poetize-leapya",
+    "备注": "2026-12-29 入库，状态待核。自托管博客系统，Vue3 + Spring Boot，含前台与管理后台（README 写明管理后台路径 /admin）。GitHub 约 42 star，pushed_at 2026-12-09，未归档。待核点：信创适配仅 README 兼容性自述，无认证清单。",
+    "资产号": 309,
+    "首次写入": "2026-12-29",
+    "直连下载": [
+      "https://github.com/LeapYa/awesome-poetize-open/archive/refs/heads/main.zip"
+    ],
+    "直连核验时间": "2026-12-29T11:35:00+08:00"
   }
 ]
