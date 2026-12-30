@@ -5961,5 +5961,73 @@
       "https://github.com/LeapYa/awesome-poetize-open/archive/refs/heads/main.zip"
     ],
     "直连核验时间": "2026-12-29T11:35:00+08:00"
+  },
+  {
+    "产品": "EasyAIoT 云边端一体化 AIoT 视频平台（开源版）",
+    "厂商": "EasyAIoT 团队（GitHub soaring-xiongkulu）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/soaring-xiongkulu/easyaiot",
+    "下载页": "https://github.com/soaring-xiongkulu/easyaiot/releases/tag/V301.1.0",
+    "文档": "https://github.com/soaring-xiongkulu/easyaiot/blob/main/README_zh.md",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 写明部署与 PANEL 打包覆盖麒麟（Kylin）/ openEuler，并提及适配统信 UOS 等国产操作系统；中文 README 写明 Atlas 300V 运行时适配飞腾 D2000 / 银河麒麟 V10 ARM64，麒麟 ARM64 有专用安装脚本。仅项目 README 自述。未见飞腾/统信认证清单。本轮飞腾认证清单 newest desc 第 1、24、44、74–76 页抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开源码（MIT）。最新 Release V301.1.0 发布页 HEAD 返回 200；该 Release 无独立安装包附件，GitHub codeload 上 V301.1.0 源码 ZIP 返回 200（application/zip），完整传输超时，未校验完整包。README 所列 Gitee Releases 的最新版也仅提供源码压缩包。",
+    "去重键": "easyaiot",
+    "备注": "2026-12-30 入库，状态待核。云边端一体化物联网与 AI 视频平台，含 WEB 模块与控制台，支持 GB28181 / ONVIF 摄像头接入。GitHub 约 797 star，最近推送 2026-12-29（香港时间），未归档。待核点：信创适配仅 README 自述；README 提及的专用安装包本轮未核到独立附件。",
+    "资产号": 310,
+    "首次写入": "2026-12-30",
+    "直连下载": [
+      "https://codeload.github.com/soaring-xiongkulu/easyaiot/zip/refs/tags/V301.1.0"
+    ],
+    "直连核验时间": "2026-12-30T11:33:37+08:00"
+  },
+  {
+    "产品": "Snet.Iot.Daq 工业数据采集平台（Web 开源版）",
+    "厂商": "Snet（GitHub shunnet）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/shunnet/Daq",
+    "下载页": "https://github.com/shunnet/Daq/releases",
+    "文档": "https://github.com/shunnet/Daq/blob/main/Snet.Iot.Daq.Web/README.DEPLOY.md",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 的 WEB 跨平台版本（Snet.Iot.Daq.Web）写明平台支持：Windows / Linux x64 / Linux ARM64（树莓派、飞腾、鲲鹏等）。仅项目 README 自述支持飞腾 CPU。未见飞腾/统信认证清单。本轮飞腾认证清单 newest desc 第 1、24、44、74–76 页抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开 Release v1.0.3.9，MIT。Web 版 Linux ARM64 与 Linux x64 发布包本轮 HEAD 均返回 200（application/octet-stream）。README 另提供 docker compose 本地构建部署，并说明发布 ghcr.io 双架构镜像。",
+    "去重键": "snet-iot-daq",
+    "备注": "2026-12-30 入库，状态可下。.NET 工业数据采集平台，Blazor Server Web 版可通过浏览器访问，README 写明端口 5051，含管理员与普通用户权限。GitHub 约 137 star，最近推送 2026-12-28（香港时间），未归档。",
+    "资产号": 311,
+    "首次写入": "2026-12-30",
+    "直连下载": [
+      "https://github.com/shunnet/Daq/releases/download/v1.0.3.9/Snet.Iot.Daq.Web-v1.0.3.9-linux-arm64.tar.gz",
+      "https://github.com/shunnet/Daq/releases/download/v1.0.3.9/Snet.Iot.Daq.Web-v1.0.3.9-linux-x64.tar.gz"
+    ],
+    "直连核验时间": "2026-12-30T11:33:37+08:00"
+  },
+  {
+    "产品": "DBBridge 数据库迁移工具（Web 服务模式）",
+    "厂商": "suoten（GitHub 开源维护者）",
+    "状态": "待核",
+    "层": "中间件",
+    "内核系": "自研",
+    "官网": "https://github.com/suoten/dbbridge",
+    "下载页": "https://github.com/suoten/dbbridge/releases",
+    "文档": "https://github.com/suoten/dbbridge",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 的 Linux 服务器安装说明将 ARM64 包标注为适用于「ARM64 服务器（鲲鹏/飞腾/Kylin）」。仅为 ARM64 下载注释，未单独说明测试或认证。未见飞腾/统信认证清单。本轮飞腾认证清单 newest desc 第 1、24、44、74–76 页抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开 Release v2.5.5，README 标明 AGPLv3。Linux ARM64 与 Linux amd64 发布包本轮 HEAD 均返回 200（application/octet-stream）。商业分发/SaaS 需商业授权。",
+    "去重键": "dbbridge-suoten",
+    "备注": "2026-12-30 入库，状态待核。Go + Vue 数据库迁移与 SQL 转换工具，Linux 服务器以 --web 模式运行时提供 Web 界面，安装后默认本机 127.0.0.1:8989；另有桌面版。GitHub 约 47 star，最近推送 2026-12-30（香港时间），未归档。待核点：信创适配证据较弱，Web 模式默认仅监听本机。",
+    "资产号": 312,
+    "首次写入": "2026-12-30",
+    "直连下载": [
+      "https://github.com/suoten/dbbridge/releases/download/v2.5.5/dbbridge-2.5.5-linux-arm64.zip",
+      "https://github.com/suoten/dbbridge/releases/download/v2.5.5/dbbridge-2.5.5-linux-amd64.zip"
+    ],
+    "直连核验时间": "2026-12-30T11:33:37+08:00"
   }
 ]
