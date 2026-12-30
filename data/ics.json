@@ -329,7 +329,9 @@
     "去重键": "iobroker-DUP",
     "备注": "并行写入重复；请用去重键 iobroker 另一条。本行可删。",
     "资产号": 84,
-    "首次写入": "2026-09-09"
+    "首次写入": "2026-09-09",
+    "直连下载": "https://www.facebook.com/docker.run",
+    "直连核验时间": "2026-12-30T15:01:34+08:00"
   },
   {
     "产品": "FrameworX / FactoryStudio Community",
@@ -344,11 +346,12 @@
     "部署方式": [
       "安装包"
     ],
-    "下载条件": "官网 Download Now；Eval 4h/会话；可注册 Community(≤1000 tags)",
+    "下载条件": "官网 Download Now；Eval 4h/会话；可注册 Community(≤1000 tags)；直连：页面疑似登录/留资墙，未见公开直链",
     "去重键": "factorystudio-frameworx",
-    "备注": "原 FactoryStudio；HTML5 Web；Community 可永久限点运行",
+    "备注": "原 FactoryStudio；HTML5 Web；Community 可永久限点运行；页面疑似登录/留资墙，未见公开直链",
     "资产号": 33,
-    "首次写入": "2026-09-09"
+    "首次写入": "2026-09-09",
+    "直连核验时间": "2026-12-30T15:01:36+08:00"
   },
   {
     "产品": "ICONICS GENESIS (Trial)",
@@ -363,13 +366,14 @@
     "部署方式": [
       "安装包"
     ],
-    "下载条件": "填写在线试用申请表后，审核通过即可获取下载链接（约 1 工作日）",
+    "下载条件": "填写在线试用申请表后，审核通过即可获取下载链接（约 1 工作日）；直连：页面疑似登录/留资墙，未见公开直链",
     "去重键": "iconics-genesis-trial",
-    "备注": "GENESIS/GENESIS64 Web HMI/SCADA；申请下载可能需 1 个工作日",
+    "备注": "GENESIS/GENESIS64 Web HMI/SCADA；申请下载可能需 1 个工作日；页面疑似登录/留资墙，未见公开直链",
     "资产号": 65,
     "首次写入": "2026-09-09",
     "下载核验时间": "2026-10-20T14:45:47+08:00",
-    "下载核验来源": "openrouter+browser"
+    "下载核验来源": "openrouter+browser",
+    "直连核验时间": "2026-12-30T15:01:36+08:00"
   },
   {
     "产品": "ChirpStack",
