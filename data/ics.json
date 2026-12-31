@@ -422,7 +422,9 @@
     "去重键": "openhab-DUP",
     "备注": "并行写入重复；请用去重键 openhab 另一条。本行可删。",
     "资产号": 82,
-    "首次写入": "2026-09-09"
+    "首次写入": "2026-09-09",
+    "直连下载": "https://github.com/openhab/openhab-distro/releases/download/5.3.0/openhab-5.3.0.zip",
+    "直连核验时间": "2026-12-31T15:04:42+08:00"
   },
   {
     "产品": "ScadaBR",
@@ -463,11 +465,12 @@
     "部署方式": [
       "安装包"
     ],
-    "下载条件": "官方免费下载客户端/服务端；约 4 路免授权观看，完整录像需许可",
+    "下载条件": "官方免费下载客户端/服务端；约 4 路免授权观看，完整录像需许可；直连：fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "去重键": "hanwha-wisenet-wave",
-    "备注": "轻量 IP VMS；Server+Client；含 Server Web Admin；自部署",
+    "备注": "轻量 IP VMS；Server+Client；含 Server Web Admin；自部署；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v",
     "资产号": 47,
-    "首次写入": "2026-09-09"
+    "首次写入": "2026-09-09",
+    "直连核验时间": "2026-12-31T15:04:50+08:00"
   },
   {
     "产品": "Scada-LTS",
@@ -509,7 +512,9 @@
     "去重键": "agent-dvr",
     "备注": "浏览器原生 NVR Web UI :8090；Win/Linux/macOS/Docker/树莓派",
     "资产号": 49,
-    "首次写入": "2026-09-09"
+    "首次写入": "2026-09-09",
+    "直连下载": "docker pull ispysoftware/agentdvr:latest",
+    "直连核验时间": "2026-12-31T15:04:51+08:00"
   },
   {
     "产品": "WVP-GB28181-pro",

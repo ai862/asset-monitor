@@ -686,11 +686,12 @@
     "Web服务": true,
     "统信清单": false,
     "适配信号": "官方版本差异表列 x86/ARM/龙芯；安装包 linux-x86_64 与 aarch64",
-    "下载条件": "官网软件下载页开放个人版/标准版/企业版及 Docker；YCM 另有独立包",
+    "下载条件": "官网软件下载页开放个人版/标准版/企业版及 Docker；YCM 另有独立包；直连：fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "去重键": "yashandb",
-    "备注": "YCM 云管为 HTTP 控制台。download.yashandb.com 对抓取 403，yashandb.com/download 可开。",
+    "备注": "YCM 云管为 HTTP 控制台。download.yashandb.com 对抓取 403，yashandb.com/download 可开。；fetch fail: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v",
     "资产号": 33,
-    "首次写入": "2026-09-03"
+    "首次写入": "2026-09-03",
+    "直连核验时间": "2026-12-31T15:04:59+08:00"
   },
   {
     "产品": "OceanBase 社区版",
@@ -704,11 +705,12 @@
     "Web服务": true,
     "统信清单": false,
     "适配信号": "产品页写兼容统信 UOS；社区 OCP 为 HTTP 控制台",
-    "下载条件": "开源社区软件中心免费下内核与 OCP；GitHub/OBD/Docker",
+    "下载条件": "开源社区软件中心免费下内核与 OCP；GitHub/OBD/Docker；直连：页面未解析到公开安装包直链",
     "去重键": "oceanbase-ce",
-    "备注": "不是 2026 国测 OceanBase 集中式 V4。社区 OCP 默认 8080。",
+    "备注": "不是 2026 国测 OceanBase 集中式 V4。社区 OCP 默认 8080。；页面未解析到公开安装包直链",
     "资产号": 34,
-    "首次写入": "2026-09-03"
+    "首次写入": "2026-09-03",
+    "直连核验时间": "2026-12-31T15:05:02+08:00"
   },
   {
     "产品": "TDengine TSDB-OSS",
@@ -726,7 +728,9 @@
     "去重键": "tdengine",
     "备注": "Explorer-OSS 为 Web 控制台。taosAdapter 提供 REST/WebSocket。",
     "资产号": 35,
-    "首次写入": "2026-09-03"
+    "首次写入": "2026-09-03",
+    "直连下载": "https://downloads.taosdata.com/apex/latest/TDengineSetup-x64.exe",
+    "直连核验时间": "2026-12-31T15:05:08+08:00"
   },
   {
     "产品": "神通数据库 OSCAR V7",
