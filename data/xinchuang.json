@@ -6034,5 +6034,49 @@
       "https://github.com/suoten/dbbridge/releases/download/v2.5.5/dbbridge-2.5.5-linux-amd64.zip"
     ],
     "直连核验时间": "2026-12-30T11:33:37+08:00"
+  },
+  {
+    "产品": "Sidekick 本机多智能体 AI 工作台（EdgeSidekick）",
+    "厂商": "GQQI（GitHub 开源维护者）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/GQQI/EdgeSidekick",
+    "下载页": "https://github.com/GQQI/EdgeSidekick/releases",
+    "文档": "https://github.com/GQQI/EdgeSidekick/blob/main/packaging/kylin/README.md",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 提供「麒麟 / Linux 安装包（.deb · AppImage）」说明，写明给银河麒麟或通用 Linux 使用，产物名为 Sidekick-<version>-kylin-<arch>.deb，并注明飞腾/鲲鹏用 ARCH=arm64。仅项目 README 自述。未见飞腾/统信认证清单。本轮飞腾认证清单 newest desc 第 1、12、31、52、63、70 页抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开源码，MIT。源码 ZIP（main）返回 200（application/zip）。最新 Release 0.3.1 仅附 Windows 安装包 EdgeSidekick-Setup-0.3.1-win-x64.exe；麒麟 deb/AppImage 需在麒麟或 Linux 上按脚本自行打包，Release 未附麒麟安装包。",
+    "去重键": "edgesidekick",
+    "备注": "2026-12-31 入库，状态待核。本机多智能体 AI 工作台，默认在浏览器打开 http://127.0.0.1:8787 的控制界面，默认仅绑定本机。GitHub 约 22 star，最近推送 2026-12-25（香港时间），未归档。待核点：麒麟安装包未作为 Release 附件发布；Web 界面默认只监听本机。",
+    "资产号": 313,
+    "首次写入": "2026-12-31",
+    "直连下载": [
+      "https://codeload.github.com/GQQI/EdgeSidekick/zip/refs/heads/main"
+    ],
+    "直连核验时间": "2026-12-31T11:25:30+08:00"
+  },
+  {
+    "产品": "班级助手（教室一体机看板与工作台）",
+    "厂商": "zhouqingge0909（GitHub 开源维护者）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/zhouqingge0909/class-assistant",
+    "下载页": "https://github.com/zhouqingge0909/class-assistant/releases",
+    "文档": "https://github.com/zhouqingge0909/class-assistant",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 写明教室一体机支持麒麟 / 统信（Linux）和 Windows，麒麟 V10 等基于 Ubuntu 20.04 的系统 x86 和 ARM 都行。仅项目 README 自述。未见飞腾/统信认证清单。本轮飞腾认证清单抽样未见该产品。统信清单未勾选核验。待核点：麒麟/统信表述针对教室一体机客户端；局域网版服务器说明为 Windows 电脑，云服务器版要求 Ubuntu 22.04 / 24.04。",
+    "下载条件": "GitHub 公开源码，MIT。Release lan-v0.4 附件 class-assistant-lan-windows.zip 跟随重定向后返回 200（application/octet-stream，约 70.5 MB）。源码 ZIP 返回 200（application/zip）。",
+    "去重键": "class-assistant",
+    "备注": "2026-12-31 入库，状态待核。教室一体机班级助手，局域网版或云服务器版启动后提供浏览器工作台地址，老师用手机或电脑登录建班、喊话和布置作业。GitHub 约 20 star，最近推送 2026-12-19（香港时间），未归档。",
+    "资产号": 314,
+    "首次写入": "2026-12-31",
+    "直连下载": [
+      "https://github.com/zhouqingge0909/class-assistant/releases/download/lan-v0.4/class-assistant-lan-windows.zip"
+    ],
+    "直连核验时间": "2026-12-31T11:25:30+08:00"
   }
 ]
