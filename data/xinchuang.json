@@ -6084,5 +6084,93 @@
       "https://github.com/zhouqingge0909/class-assistant/releases/download/lan-v0.4/class-assistant-lan-windows.zip"
     ],
     "直连核验时间": "2026-12-31T11:25:30+08:00"
+  },
+  {
+    "产品": "STX SeaTunnel 一站式运维管理平台",
+    "厂商": "LeonYoah（GitHub 开源维护者）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://www.stxcli.com",
+    "下载页": "https://github.com/LeonYoah/stx/releases",
+    "文档": "https://github.com/LeonYoah/stx",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 的离线包说明写明 stx-<ver>-linux-amd64-offline.tar.gz 适用于 glibc ≥ 2.28 的环境，并列 openEuler、Kylin V10。仅项目 README 自述。本轮飞腾认证清单最新页与抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开源码，Apache-2.0。Release v1.8.1（2026-12-27）附件 stx-v1.8.1-linux-amd64-offline.tar.gz 跟随重定向后返回 200（application/octet-stream，161,098,907 字节），无需登录。",
+    "去重键": "stx-leonyoah",
+    "备注": "2027-01-01 入库。SeaTunnel 一站式运维管理平台，提供主机与 Agent、集群生命周期、安装包与连接器、监控诊断和作业工作台。Web UI 端口 17880。GitHub 约 69 star，最近推送 2027-01-01（香港时间），未归档。",
+    "资产号": 315,
+    "首次写入": "2027-01-01",
+    "直连下载": [
+      "https://github.com/LeonYoah/stx/releases/download/v1.8.1/stx-v1.8.1-linux-amd64-offline.tar.gz"
+    ],
+    "直连核验时间": "2027-01-01T11:24:50+08:00"
+  },
+  {
+    "产品": "靖界 JingJie 边界入侵检测与防御系统（社区版）",
+    "厂商": "linxinxiaotuanzi（GitHub 开源维护者）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://openips.fondness.com.cn",
+    "下载页": "https://github.com/linxinxiaotuanzi/JingJie/releases",
+    "文档": "https://openips.fondness.com.cn/docs",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 操作系统支持表列出 Anolis、openEuler、Kylin、UOS。仅项目 README 自述。本轮飞腾认证清单抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub Releases 公开发布离线包。v1.6.4 附件 jingjie-offline-v1.6.4-amd64.tar.gz 跟随重定向后返回 200（application/octet-stream，139,425,337 字节）。README 写明开箱即用为永久免费社区版，更高版本通过签名许可证解锁。",
+    "去重键": "jingjie",
+    "备注": "2027-01-01 入库。自托管边界 IDS/IPS，部署后提供 HTTPS Web 安全控制台，默认端口 9443。GitHub 约 25 star，最近推送 2026-12-29（香港时间），未归档。",
+    "资产号": 316,
+    "首次写入": "2027-01-01",
+    "直连下载": [
+      "https://github.com/linxinxiaotuanzi/JingJie/releases/download/v1.6.4/jingjie-offline-v1.6.4-amd64.tar.gz"
+    ],
+    "直连核验时间": "2027-01-01T11:24:50+08:00"
+  },
+  {
+    "产品": "ServerGuard 服务器自愈运维与安全面板",
+    "厂商": "suoten（GitHub 开源维护者）",
+    "状态": "可下",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://sg.jjtt.net/",
+    "下载页": "https://github.com/suoten/ServerGuard/releases",
+    "文档": "https://github.com/suoten/ServerGuard",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 安装说明写明 ARM64（鲲鹏/飞腾/Kylin V10），支持系统表写明 Kylin V10 x86_64 / aarch64 完全支持，并给出 CentOS/Kylin 防火墙示例。仅项目 README 自述。本轮飞腾认证清单抽样未见该产品。统信清单未勾选核验。",
+    "下载条件": "GitHub 公开源码，Apache-2.0。Release 0.3.3 附件 serverguard-0.3.3-linux-arm64.zip 跟随重定向后返回 200（application/octet-stream，21,041,818 字节），无需登录。",
+    "去重键": "serverguard",
+    "备注": "2027-01-01 入库。服务器自愈运维与安全 Agent，安装后浏览器访问仪表盘，默认端口 18090。GitHub 约 18 star，最近推送 2026-10-24（香港时间），未归档。",
+    "资产号": 317,
+    "首次写入": "2027-01-01",
+    "直连下载": [
+      "https://github.com/suoten/ServerGuard/releases/download/0.3.3/serverguard-0.3.3-linux-arm64.zip"
+    ],
+    "直连核验时间": "2027-01-01T11:24:50+08:00"
+  },
+  {
+    "产品": "Crew 开源版 WorkBuddy（本地多智能体工作台）",
+    "厂商": "shuishenghualalala（GitHub 开源维护者）",
+    "状态": "待核",
+    "层": "其它",
+    "内核系": "自研",
+    "官网": "https://github.com/shuishenghualalala/Ace",
+    "下载页": "https://github.com/shuishenghualalala/Ace/releases",
+    "文档": "https://github.com/shuishenghualalala/Ace",
+    "Web服务": true,
+    "统信清单": false,
+    "适配信号": "仓库 README 写明 Linux（麒麟 / 统信）有对应安装包，并列出 crew-desktop_<版本>_uos_amd64.deb 与 crew-desktop_<版本>_kylin_amd64.deb。仅项目 README 自述。本轮飞腾认证清单抽样未见该产品。统信清单未勾选核验。待核点：麒麟/统信安装包是桌面发行包，README 写明安装包不包含 web/dist；Web 客户端需源码按 --with-web 安装，且默认仅监听本机。",
+    "下载条件": "GitHub 公开源码，Apache-2.0。Release v0.28.36 附件 crew-desktop_0.28.36_kylin_amd64.deb 跟随重定向后返回 200（application/octet-stream，242,976,852 字节）。源码 ZIP 返回 200（application/zip）。",
+    "去重键": "crew-ace",
+    "备注": "2027-01-01 入库，状态待核。本地多智能体工作台，客户端形态包括 Desktop、Web、CLI。GitHub 约 30 star，最近推送 2026-12-18（香港时间），未归档。",
+    "资产号": 318,
+    "首次写入": "2027-01-01",
+    "直连下载": [
+      "https://github.com/shuishenghualalala/Ace/releases/download/v0.28.36/crew-desktop_0.28.36_kylin_amd64.deb"
+    ],
+    "直连核验时间": "2027-01-01T11:24:50+08:00"
   }
 ]
